@@ -21,6 +21,10 @@ public class StackQueueTest {
         assertThrows(NoSuchElementException.class, () -> new MyStack<Integer>().pop());
     }
 
+    public static void testStackPeekKosong() {
+        assertThrows(NoSuchElementException.class, () -> new MyStack<Integer>().peek());
+    }
+
     public static void testQueueFifo() {
         MyQueue<String> q = new MyQueue<>();
         q.enqueue("a");
